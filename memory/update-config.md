@@ -1,0 +1,1 @@
+Updated dark mode toggle to use a proper sun/moon icon with consistent styling across the landing page and main app. Added dedicated CSS for the landing theme toggle with proper sun icon (sun-fill) in dark mode and moon stars (moon-stars-fill) in light mode, with appropriate color contrast and animation.
