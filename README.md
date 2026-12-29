@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Precy's Beauty Salon
 
 A Laravel 13 appointment management app for salon admins, staff, and customers. The interface uses Blade, Bootstrap 5, and a responsive salon-inspired theme.
@@ -28,3 +29,7 @@ Customers can also create their own account from the sign-in page. Admins can ad
 ## Tests
 
 Run the test suite with `php artisan test`. The workflow tests cover role-based access, appointment booking and time conflicts, staff schedule assignments and visibility, and automatic sales recording for completed services.
+=======
+# Salon_laravel
+salon booking management system
+>>>>>>> fb28fadd0a0e1a9b8b91d948850b8f3fb2f5f818
